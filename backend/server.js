@@ -25,7 +25,6 @@ const userSchema = new mongoose.Schema({
   departemen: { type: String, required: true },
 });
 
-// ⬇️ Tambahkan ini
 const User = mongoose.model("User", userSchema);
 
 // Routes
